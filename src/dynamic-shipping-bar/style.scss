@@ -1,0 +1,21 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-dynamic-shipping-bar {
+
+	&.is-complete {
+		.main-banner {
+			display: none;
+		}
+	}
+
+	&:not(.is-complete) {
+		.complete-banner {
+			display: none;
+		}
+	}
+}

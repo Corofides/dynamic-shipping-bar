@@ -1,0 +1,10 @@
+{
+	"core": "https://wordpress.org/wordpress-6.9.4.zip",
+	"plugins": [
+    "https://downloads.wordpress.org/plugin/woocommerce.zip",
+		"."
+	],
+	"lifecycleScripts": {
+		"afterStart": "bash import-data.sh"
+	}
+}

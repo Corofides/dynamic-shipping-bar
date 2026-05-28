@@ -1,0 +1,28 @@
+{
+	"name": "dynamic-shipping-bar",
+	"version": "0.1.0",
+	"description": "Example block scaffolded with Create Block tool.",
+	"author": "The WordPress Contributors",
+	"license": "GPL-2.0-or-later",
+	"main": "build/index.js",
+	"scripts": {
+		"build": "wp-scripts build --webpack-copy-php --blocks-manifest",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"packages-update": "wp-scripts packages-update",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"start": "wp-scripts start --webpack-copy-php --blocks-manifest",
+		"env": "wp-env",
+        "wp:start": "wp-env start && wp-env run cli wp core install --url=http://localhost:8888 --title=\"Dev Site\" --admin_user=admin --admin_password=password --admin_email=admin@test.com --skip-email"
+	},
+	"dependencies": {
+		"@wordpress/block-editor": "latest",
+		"@wordpress/blocks": "latest",
+		"@wordpress/i18n": "latest"
+	},
+	"devDependencies": {
+		"@wordpress/env": "^11.6.0",
+		"@wordpress/scripts": "^32.2.0"
+	}
+}
